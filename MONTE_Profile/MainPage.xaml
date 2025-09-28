@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MONTE_Profile.MainPage"
+             BackgroundColor="#ffc3c3">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="15">
+            <!--Logo-->
+            <Image
+                Margin="0, 80, 0, 20"
+                Source="profile.png"
+                HeightRequest="185"
+                Aspect="AspectFit" />
+
+            <!--Heading-->
+            <Label
+                Text="Welcome to my profile!"
+                FontFamily="Segoe UI"
+                FontAttributes="Bold"
+                FontSize="24"               
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                LineBreakMode="WordWrap"
+                TextColor="#2B2B2B">
+                <Label.Shadow>
+                    <Shadow Brush="Gray"
+                            Offset="5,5"
+                            Radius="10"
+                            Opacity="0.6" />
+                </Label.Shadow>
+            </Label>
+
+            <!--Description-->
+            <Label
+                Text="Welcome to my space! Here you’ll find my socials, ways to connect, and a gallery of my favorite moments and creations — all in one place."
+                FontFamily="Segoe UI"
+                FontSize="16"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                LineBreakMode="WordWrap"
+                TextColor="#2B2B2B">
+                <Label.Shadow>
+                    <Shadow Brush="Gray"
+                                Offset="2,2"
+                                Radius="10"
+                                Opacity="0.6" />
+                </Label.Shadow>
+            </Label>
+
+            <!--Button-->
+            <Button
+                x:Name="GetStartedBtn"
+                Text="Get Started" 
+                FontAttributes="Bold"
+                BackgroundColor="#ff66c4"
+                FontFamily="Segoe UI"
+                SemanticProperties.Hint="Proceeds to the Circle Maker."
+                Clicked="GetStartedClicked"
+                Margin="0, 50, 0, 0"
+                VerticalOptions="End"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
